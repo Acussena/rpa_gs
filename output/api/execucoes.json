@@ -1,5 +1,28 @@
 [
   {
+    "id": "EX20261203T075710",
+    "inicio": "2026-12-03T07:57:10",
+    "fim": "2026-12-03T07:57:43",
+    "status": "FALHA_PREVISAO",
+    "nivel": null,
+    "justificativa": null,
+    "fonte_previsao": null,
+    "chuva_24h_mm": null,
+    "pico_mm_h": null,
+    "probabilidade_max_pct": null,
+    "linhas_lidas": 0,
+    "inspecoes_validas": 0,
+    "rejeitados": 0,
+    "duplicados": 0,
+    "arquivos_invalidos": 0,
+    "ordens_geradas": 0,
+    "excedentes": 0,
+    "alertas_enviados": 0,
+    "alertas_ignorados": 0,
+    "falhas_envio": 0,
+    "mensagem": "API de previsão fora do ar e sem cache válido"
+  },
+  {
     "id": "EX20261202T032912",
     "inicio": "2026-12-02T03:29:12",
     "fim": "2026-12-02T03:29:12",
