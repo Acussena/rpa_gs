@@ -1,8 +1,8 @@
 {
   "execucao": {
-    "id": "EX20261203T075710",
-    "inicio": "2026-12-03T07:57:10",
-    "status": "FALHA_PREVISAO",
+    "id": "EX20261204T144042",
+    "inicio": "2026-12-04T14:40:42",
+    "status": "SEM_ACAO",
     "ordens_geradas": 0,
     "excedentes": 0,
     "alertas_enviados": 0,
@@ -13,9 +13,15 @@
     "rejeitados": 0,
     "duplicados": 0,
     "arquivos_invalidos": 0,
-    "mensagem": "API de previsão fora do ar e sem cache válido",
-    "fim": "2026-12-03T07:57:43",
-    "codigo_saida": 2
+    "fonte_previsao": "open-meteo",
+    "chuva_24h_mm": 1.4,
+    "pico_mm_h": 0.9,
+    "probabilidade_max_pct": 85.0,
+    "nivel": "NORMAL",
+    "justificativa": "1.4 mm em 24h abaixo do limite de 20 mm",
+    "mensagem": "Chuva abaixo do limite - nenhuma ação necessária",
+    "fim": "2026-12-04T14:40:42",
+    "codigo_saida": 0
   },
   "ordens_servico": [],
   "alertas": [],
