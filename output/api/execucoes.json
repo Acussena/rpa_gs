@@ -1,5 +1,28 @@
 [
   {
+    "id": "EX20261205T144151",
+    "inicio": "2026-12-05T14:41:51",
+    "fim": "2026-12-05T14:41:51",
+    "status": "SEM_ACAO",
+    "nivel": "NORMAL",
+    "justificativa": "18.3 mm em 24h abaixo do limite de 20 mm",
+    "fonte_previsao": "open-meteo",
+    "chuva_24h_mm": 18.3,
+    "pico_mm_h": 2.3,
+    "probabilidade_max_pct": 99.0,
+    "linhas_lidas": 0,
+    "inspecoes_validas": 0,
+    "rejeitados": 0,
+    "duplicados": 0,
+    "arquivos_invalidos": 0,
+    "ordens_geradas": 0,
+    "excedentes": 0,
+    "alertas_enviados": 0,
+    "alertas_ignorados": 0,
+    "falhas_envio": 0,
+    "mensagem": "Chuva abaixo do limite - nenhuma ação necessária"
+  },
+  {
     "id": "EX20261204T144042",
     "inicio": "2026-12-04T14:40:42",
     "fim": "2026-12-04T14:40:42",
