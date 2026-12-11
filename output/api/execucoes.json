@@ -1,5 +1,28 @@
 [
   {
+    "id": "EX20261210T231638",
+    "inicio": "2026-12-10T23:16:38",
+    "fim": "2026-12-10T23:16:39",
+    "status": "SEM_ACAO",
+    "nivel": "NORMAL",
+    "justificativa": "4.1 mm em 24h abaixo do limite de 20 mm",
+    "fonte_previsao": "open-meteo",
+    "chuva_24h_mm": 4.1,
+    "pico_mm_h": 3.2,
+    "probabilidade_max_pct": 89.0,
+    "linhas_lidas": 0,
+    "inspecoes_validas": 0,
+    "rejeitados": 0,
+    "duplicados": 0,
+    "arquivos_invalidos": 0,
+    "ordens_geradas": 0,
+    "excedentes": 0,
+    "alertas_enviados": 0,
+    "alertas_ignorados": 0,
+    "falhas_envio": 0,
+    "mensagem": "Chuva abaixo do limite - nenhuma ação necessária"
+  },
+  {
     "id": "EX20261209T205200",
     "inicio": "2026-12-09T20:52:00",
     "fim": "2026-12-09T20:52:00",
@@ -665,28 +688,5 @@
     "alertas_ignorados": 0,
     "falhas_envio": 0,
     "mensagem": "API de previsão fora do ar e sem cache válido"
-  },
-  {
-    "id": "EX20261118T124748",
-    "inicio": "2026-11-18T12:47:48",
-    "fim": "2026-11-18T12:47:51",
-    "status": "SEM_ACAO",
-    "nivel": "NORMAL",
-    "justificativa": "3.3 mm em 24h abaixo do limite de 20 mm",
-    "fonte_previsao": "cache (0.0h atrás)",
-    "chuva_24h_mm": 3.3,
-    "pico_mm_h": 2.2,
-    "probabilidade_max_pct": 75.0,
-    "linhas_lidas": 0,
-    "inspecoes_validas": 0,
-    "rejeitados": 0,
-    "duplicados": 0,
-    "arquivos_invalidos": 0,
-    "ordens_geradas": 0,
-    "excedentes": 0,
-    "alertas_enviados": 0,
-    "alertas_ignorados": 0,
-    "falhas_envio": 0,
-    "mensagem": "Chuva abaixo do limite - nenhuma ação necessária"
   }
 ]
