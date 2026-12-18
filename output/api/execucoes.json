@@ -1,5 +1,28 @@
 [
   {
+    "id": "EX20261218T123329",
+    "inicio": "2026-12-18T12:33:29",
+    "fim": "2026-12-18T12:33:29",
+    "status": "SEM_ACAO",
+    "nivel": "NORMAL",
+    "justificativa": "4.4 mm em 24h abaixo do limite de 20 mm",
+    "fonte_previsao": "open-meteo",
+    "chuva_24h_mm": 4.4,
+    "pico_mm_h": 1.4,
+    "probabilidade_max_pct": 98.0,
+    "linhas_lidas": 0,
+    "inspecoes_validas": 0,
+    "rejeitados": 0,
+    "duplicados": 0,
+    "arquivos_invalidos": 0,
+    "ordens_geradas": 0,
+    "excedentes": 0,
+    "alertas_enviados": 0,
+    "alertas_ignorados": 0,
+    "falhas_envio": 0,
+    "mensagem": "Chuva abaixo do limite - nenhuma ação necessária"
+  },
+  {
     "id": "EX20261217T123445",
     "inicio": "2026-12-17T12:34:45",
     "fim": "2026-12-17T12:34:45",
@@ -665,28 +688,5 @@
     "alertas_ignorados": 0,
     "falhas_envio": 0,
     "mensagem": "Chuva abaixo do limite - nenhuma ação necessária"
-  },
-  {
-    "id": "EX20261118T154702",
-    "inicio": "2026-11-18T15:47:02",
-    "fim": "2026-11-18T15:47:03",
-    "status": "CONCLUIDO_COM_PENDENCIAS",
-    "nivel": "ALERTA",
-    "justificativa": "75.0 mm em 24h >= 50 mm (alerta)",
-    "fonte_previsao": "simulacao",
-    "chuva_24h_mm": 75.0,
-    "pico_mm_h": 22.5,
-    "probabilidade_max_pct": 90.0,
-    "linhas_lidas": 44,
-    "inspecoes_validas": 23,
-    "rejeitados": 7,
-    "duplicados": 2,
-    "arquivos_invalidos": 1,
-    "ordens_geradas": 19,
-    "excedentes": 4,
-    "alertas_enviados": 0,
-    "alertas_ignorados": 17,
-    "falhas_envio": 0,
-    "mensagem": "[Boca de Lobo] ALERTA - 75 mm previstos. 19 OS geradas (4 aguardando reforço), 0 alertas enviados. Áreas: Jardim Pantanal, Vila Itaim, Jardim Helena, Jardim Romano."
   }
 ]
