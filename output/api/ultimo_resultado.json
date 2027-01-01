@@ -1,7 +1,7 @@
 {
   "execucao": {
-    "id": "EX20261231T135658",
-    "inicio": "2026-12-31T13:56:58",
+    "id": "EX20270101T140331",
+    "inicio": "2027-01-01T14:03:31",
     "status": "SEM_ACAO",
     "ordens_geradas": 0,
     "excedentes": 0,
@@ -14,13 +14,13 @@
     "duplicados": 0,
     "arquivos_invalidos": 0,
     "fonte_previsao": "open-meteo",
-    "chuva_24h_mm": 0.7,
-    "pico_mm_h": 0.4,
-    "probabilidade_max_pct": 49.0,
+    "chuva_24h_mm": 3.8,
+    "pico_mm_h": 1.3,
+    "probabilidade_max_pct": 100.0,
     "nivel": "NORMAL",
-    "justificativa": "0.7 mm em 24h abaixo do limite de 20 mm",
+    "justificativa": "3.8 mm em 24h abaixo do limite de 20 mm",
     "mensagem": "Chuva abaixo do limite - nenhuma ação necessária",
-    "fim": "2026-12-31T13:56:58",
+    "fim": "2027-01-01T14:03:31",
     "codigo_saida": 0
   },
   "ordens_servico": [],
